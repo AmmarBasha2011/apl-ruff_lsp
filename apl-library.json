@@ -1,0 +1,20 @@
+{
+  "name": "ruff_lsp",
+  "package": "ruff-lsp",
+  "version": "1.0.0",
+  "title": "مكتبة ruff_lsp — مكتبة ruff_lsp للغة APL للغة APL",
+  "description": "مكتبة ruff_lsp للغة APL. كلمات عربية للغة APL تلف حزمة ruff_lsp.",
+  "entry": "ruff_lsp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ruff-lsp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ruff_lsp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ruff_lsp"
+}
